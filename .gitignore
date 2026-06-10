@@ -1,0 +1,13 @@
+# Server build output
+server/cookiesync.exe
+server/*.exe
+
+# Data files
+cookies.json
+storage.json
+server/cookies.json
+server/storage.json
+
+# Editor / OS
+.vscode/
+*.log
