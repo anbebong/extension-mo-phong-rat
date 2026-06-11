@@ -183,7 +183,7 @@ func main() {
 		}
 	})
 
-	addr := "127.0.0.1:8787"
+	addr := "0.0.0.0:8787"
 	log.Println("listening on", addr)
 	log.Fatal(http.ListenAndServe(addr, nil))
 }
